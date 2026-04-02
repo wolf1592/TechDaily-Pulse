@@ -1,0 +1,144 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 16 67% 96%;
+    --foreground: 20 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 20% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 20% 10%;
+    --primary: 17 56% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 16 30% 90%;
+    --secondary-foreground: 17 56% 30%;
+    --muted: 16 10% 85%;
+    --muted-foreground: 20 10% 40%;
+    --accent: 342 53% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 17 20% 88%;
+    --input: 17 20% 88%;
+    --ring: 17 56% 52%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 20 20% 5%;
+    --foreground: 16 20% 95%;
+    --card: 20 20% 8%;
+    --card-foreground: 16 20% 95%;
+    --popover: 20 20% 8%;
+    --popover-foreground: 16 20% 95%;
+    --primary: 17 56% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 20% 15%;
+    --secondary-foreground: 17 56% 80%;
+    --muted: 20 10% 20%;
+    --muted-foreground: 20 10% 65%;
+    --accent: 342 53% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 20% 15%;
+    --input: 20 20% 15%;
+    --ring: 17 56% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-primary/20 scroll-smooth;
+  }
+}
+
+/* Custom Scrollbar for Media Library */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-primary/20 rounded-full hover:bg-primary/40;
+}
+
+.article-content p {
+  @apply mb-6 leading-relaxed text-lg;
+}
+
+.article-content h2 {
+  @apply text-3xl font-bold mt-12 mb-6 text-primary scroll-mt-24;
+}
+
+.article-content h3 {
+  @apply text-2xl font-bold mt-8 mb-4 text-foreground scroll-mt-24;
+}
+
+.article-content img {
+  @apply rounded-2xl my-10 w-full h-auto object-cover shadow-2xl;
+}
+
+.article-content ul, .article-content ol {
+  @apply mb-6 ml-6 space-y-2 list-disc;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/20 rounded-full hover:bg-primary/40 transition-colors;
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+@keyframes pulse-red {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(239, 68, 68, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.animate-pulse-live {
+  animation: pulse-red 2s infinite;
+}
+
+/* Hover effects for Sidebar */
+.sidebar-item-hover {
+  @apply relative pl-4 transition-all duration-300;
+}
+
+.sidebar-item-hover::before {
+  content: '';
+  @apply absolute left-0 top-0 bottom-0 w-0.5 bg-primary transform scale-y-0 transition-transform duration-300 origin-center;
+}
+
+.sidebar-item-hover:hover::before {
+  @apply scale-y-100;
+}
+
+.sidebar-item-hover:hover h4 {
+  @apply text-primary;
+}

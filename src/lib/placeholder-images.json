@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-article",
+      "description": "Latest smartphone innovation",
+      "imageUrl": "https://picsum.photos/seed/tech1/1200/600",
+      "imageHint": "smartphone technology"
+    },
+    {
+      "id": "article-1",
+      "description": "Gaming laptop setup",
+      "imageUrl": "https://picsum.photos/seed/gaming1/600/400",
+      "imageHint": "gaming laptop"
+    },
+    {
+      "id": "article-2",
+      "description": "AI Coding assistant",
+      "imageUrl": "https://picsum.photos/seed/software1/600/400",
+      "imageHint": "coding artificial intelligence"
+    },
+    {
+      "id": "article-3",
+      "description": "Electric vehicle interior",
+      "imageUrl": "https://picsum.photos/seed/car1/600/400",
+      "imageHint": "electric vehicle"
+    },
+    {
+      "id": "article-4",
+      "description": "Space exploration rocket",
+      "imageUrl": "https://picsum.photos/seed/space1/600/400",
+      "imageHint": "space rocket"
+    },
+    {
+      "id": "article-5",
+      "description": "Smart home devices",
+      "imageUrl": "https://picsum.photos/seed/home1/600/400",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "category-software",
+      "description": "Abstract software code",
+      "imageUrl": "https://picsum.photos/seed/soft/800/400",
+      "imageHint": "software code"
+    },
+    {
+      "id": "category-hardware",
+      "description": "Computer hardware components",
+      "imageUrl": "https://picsum.photos/seed/hard/800/400",
+      "imageHint": "computer motherboard"
+    }
+  ]
+}
